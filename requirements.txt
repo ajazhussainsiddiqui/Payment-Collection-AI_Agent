@@ -1,0 +1,15 @@
+langchain-mistralai==1.1.5
+langgraph==1.2.11
+requests==2.34.2
+python-dotenv==1.2.2
+
+pydantic==2.11.10
+pydantic-settings==2.15.0
+
+langchain-core==1.5.5
+
+# langchain-ollama==1.1.0
+
+loguru==0.7.3
+
+python-dateutil

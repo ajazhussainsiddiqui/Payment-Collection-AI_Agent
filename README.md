@@ -22,7 +22,7 @@ It handles natural language inputs like "my name is Nithin Jain", "DOB is May 14
 ### 1. Clone and install dependencies
 
 ```bash
-git clone <repo-url>
+git clone <https://github.com/ajazhussainsiddiqui/Payment-Collection-AI_Agent>
 cd payment-agent
 pip install -r requirements.txt
 ```
@@ -44,7 +44,7 @@ BASE_URL=https://your-custom-endpoint.com
 ### 3. Run the CLI
 
 ```bash
-python cli.py
+python src/cli.py   # from home directory 
 ```
 
 Type your messages and hit enter. Type `exit` or `quit` to stop.
@@ -180,4 +180,4 @@ The agent struggles most when the LLM extractor misses a field buried in a very 
 4. **Rate limiting**: Add backoff and circuit breaker for the payment API.
 5. **Logging hygiene**: Card numbers are masked in logs, but I'd audit the full pipeline to make sure nothing leaks.
 6. **TTs Model Integration**: This would be really fun to integrate TTs in this and make only chat agent to voice payment handling agent (by deffinetilly reaquired better architecture then this).
-7. **Architecture Touchup**: If I get time, I would like to approach this problem bit differentilly (I know it's not sound like just improvement).
+7. **Architecture Touchup**: If I get time, I would like to approach this problem bit differentilly (I know it doesn't sound like just improvement).

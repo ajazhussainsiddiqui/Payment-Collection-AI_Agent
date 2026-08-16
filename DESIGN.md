@@ -85,4 +85,4 @@ The biggest tradeoff is the **strict verification**. The spec demands exact name
 ---
 
 ## 4. What I'd Improve With More Time  
-Well I do talk about this in [README.md](README.md) file. In summary, Right now, due to security Static and humnoid interaction tradeoff, I choose security, But I am not really much happy about this. Next time I will try to make more humanoid without security compermising. it's take lots of time.  
+Well I do talk about this in [README.md](README.md) file. Well is a summary thought: In implemented one, due to tradeoff between security and humnoid interaction. I choose security, But I am not really much happy about this. Next time I will try to make more humanoid agent without security compermising. it will consume of time.  
